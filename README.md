@@ -1,4 +1,4 @@
-# Git and GitHub Practice
+# Git Conflict Resolution Practice
 
 This project demonstrates Linux basics, Git version control, GitHub repository management, branching, merging, merge conflict resolution, and pull requests.
 
