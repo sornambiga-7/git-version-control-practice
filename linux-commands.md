@@ -12,3 +12,13 @@
 | mv | Moves or renames files |
 | cat | Displays file content |
 | clear | Clears terminal |
+
+## Additional Commands
+
+| Command | Description |
+|---|---|
+| whoami | Displays current username |
+| date | Displays current date and time |
+| echo | Prints text |
+| head | Displays the first lines of a file |
+| tail | Displays the last lines of a file |
