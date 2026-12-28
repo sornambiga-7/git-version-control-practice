@@ -1,5 +1,4 @@
-# Git and GitHub Learning
-
+# Git Version Control Practice
 This project demonstrates Linux basics, Git version control, GitHub repository management, branching, merging, merge conflict resolution, and pull requests.
 
 ## Topics Covered
